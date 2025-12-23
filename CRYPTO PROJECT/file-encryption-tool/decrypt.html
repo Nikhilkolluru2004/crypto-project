@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Decrypt File</title>
+    <link rel="stylesheet" href="css/decrypt.css">
+</head>
+<body>
+
+    <div class="decrypt-container">
+        <h2>File Decryption</h2>
+
+        <div class="file-box">
+            <input type="file" id="fileInput" class="file-input">
+        </div>
+
+        <button class="decrypt-btn" onclick="decryptFile()">
+            Decrypt & Download
+        </button>
+
+        <a href="encrypt.html" class="nav-link">
+            Go to Encryption Page
+        </a>
+    </div>
+
+    <script src="js/crypto.js"></script>
+    <script src="js/download.js"></script>
+    <script src="js/decrypt.js"></script>
+</body>
+</html>

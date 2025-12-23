@@ -1,0 +1,114 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #232526, #414345);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.decrypt-container {
+    width: 380px;
+    padding: 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Heading */
+.decrypt-container h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* File Box */
+.file-box {
+    margin-bottom: 25px;
+}
+
+/* File Input */
+.file-input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 2px dashed rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* File hover */
+.file-input:hover {
+    border-color: #ffdd00;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Decrypt Button */
+.decrypt-btn {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff8008, #ffc837);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Button hover */
+.decrypt-btn:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #ffc837, #ff8008);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Button active */
+.decrypt-btn:active {
+    transform: scale(0.97);
+}
+
+/* Navigation link */
+.nav-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #ffdd00;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Link hover */
+.nav-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
